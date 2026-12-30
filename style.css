@@ -1,0 +1,35 @@
+:root{--ink:#29241f;--muted:#655e55;--green:#145850;--rule:#ded9cb;--paper:#fffcf5}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.4rem}
+body{margin:0 auto;padding:0 clamp(20px,5vw,60px);max-width:1100px;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--green);text-decoration-thickness:.075em;text-underline-offset:.21em}
+a:hover{text-decoration-thickness:.14em}
+a:focus-visible{outline:3px solid #b94812;outline-offset:4px}
+header,footer,.brand,nav,.game{display:flex;align-items:center;gap:1rem;justify-content:space-between}
+header,footer{font-size:.9375rem;padding:1.4rem 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:1.2rem;font-weight:800;letter-spacing:-.04em;gap:.65rem;color:#134d48}
+main{max-width:43rem;margin:clamp(2.2rem,6vw,4.6rem) auto}
+h1,h2,.lead{font-family:Georgia,serif;text-wrap:pretty}
+h1,h2{line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(2.8rem,8vw,4.6rem);margin:.65rem 0}
+h2{font-size:clamp(1.6rem,4vw,2rem);margin:0 0 1rem}
+p{margin:.85rem 0}
+.eyebrow{font-size:.81rem;color:#93411d;font-weight:750;text-transform:uppercase;letter-spacing:.095em}
+.date,footer{font-size:.92rem;color:var(--muted)}
+.lead{font-size:clamp(1.3rem,3vw,1.55rem);line-height:1.52;margin:1.5rem 0}
+aside,.game{padding:clamp(18px,4vw,30px);background:#e6f1e9;border-radius:16px;color:#133f39}
+aside h2{font-size:1.55rem}
+aside p:last-child{margin-bottom:0}
+nav{flex-wrap:wrap;justify-content:flex-start;gap:.5rem 1.5rem;font-size:.96rem;font-weight:600;padding-top:1.4rem}
+section{margin-top:2.15rem;padding-top:2.15rem;border-top:1px solid var(--rule)}
+ul{padding-left:1.4rem}
+li{margin:.6rem 0;padding-left:.25rem}
+li::marker{color:#a04b23}
+.email{display:inline-block;font-weight:700;margin:.5em 0}
+footer{border-top:1px solid var(--rule);border-bottom:0;flex-wrap:wrap}
+.game{text-decoration:none}
+.game:hover{background:#d8ebde}
+.game strong{font-size:1.25rem;letter-spacing:-.035em}
+.game span+span{font-size:2rem}
+@media(max-width:480px){body{font-size:1rem}.brand{font-size:1rem}header{gap:.4rem;font-size:.87rem}.brand svg{width:32px}}
+@media print{header,nav,footer{display:none}body{font-size:11pt}main{margin:0}h1{font-size:26pt}h2{break-after:avoid}}
